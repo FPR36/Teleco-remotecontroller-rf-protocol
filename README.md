@@ -1,10 +1,26 @@
-Update 17/11/2026
-HA integration. Attached the yaml file needed for ESPHOME to setup a board (wemosd1 mini)  with RFM95b transmitter.
-After installtion in HA buttons will appear for controlling the slats.
-Sorry that the comments are writting in my native language.
-Slats.yaml and sx 1286 (for esphome)
-Modification is also possible to other RF chips.
-The codes used in the file to control the Slats need to be updated to your system, see explaination below and also the discussion on Issues topic
+## Update 17/11/2026 - Home Assistant Integration
+
+I've attached the ESPHome YAML configuration required to set up a **Wemos D1 Mini** with an **RFM95B transmitter**. Once configured and added to Home Assistant, control buttons will automatically appear, allowing you to operate the slats directly from Home Assistant.
+
+**Included files:**
+- `Slats.yaml`
+- `sx1286` configuration for ESPHome
+
+The solution can also be adapted to other RF transceiver chips if needed.
+
+### Important: Configure Your Own RF Codes
+
+The RF codes included in the example configuration are **not universal** and must be replaced with the codes from your own system.
+
+These codes can be obtained by:
+- Capturing transmissions from the original transmitter (TX) using an SDR (Software Defined Radio), or
+- Using a compatible receiver capable of decoding and displaying the transmitted data.
+
+Please refer to the explanation below and the discussion in the **Issues** section for details on how to capture and identify the required codes.
+
+### Notes
+
+Sorry for the comments in the YAML files being written in my native language. The configuration itself should still be easy to follow, and I'll be happy to answer any questions.
 
 
 # Teleco-remotecontroller-rf-protocol for adjustable slats unit TVPLD868C150TT integration with android app via a second remote unit
